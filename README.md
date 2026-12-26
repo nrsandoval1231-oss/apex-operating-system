@@ -127,3 +127,9 @@ The latest verified baseline is in [`STATUS.md`](STATUS.md).
 - Do not edit or delete applied migrations; reverse behavior with a new forward migration.
 - Do not issue real customer links until the final HTTPS origin is configured.
 - Do not treat archived fixtures or the legacy Proposal engine as current production authority.
+
+## Builder handoff
+
+[STATE.md](STATE.md) · [MISSION.md](MISSION.md) · [AGENTS.md](AGENTS.md) · [CLAUDE.md](CLAUDE.md) · [MEMORY.md](MEMORY.md)
+
+[STATUS.md](STATUS.md) · [PRD FINAL.md](PRD%20FINAL.md) · [README.md](docs/prd/README.md) · [HANDOFF.md](docs/HANDOFF.md) · [prd.md](apps/website/docs/prd.md) · [cinematic-homepage-vision.md](apps/website/docs/cinematic-homepage-vision.md) · [prd-pool-spa-plan-takeoff.md](apps/designer/prd-pool-spa-plan-takeoff.md)
