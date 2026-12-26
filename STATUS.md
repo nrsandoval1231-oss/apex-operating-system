@@ -14,7 +14,7 @@
 
 **Toolchain:** Node 24 (`.nvmrc`), pnpm 11.18.0 (`engines`). `pnpm verify` and `bash scripts/ci.sh` pass locally; the PostgreSQL/S3 adapter suite is skipped unless `DATABASE_URL` and `S3_*` are set, and a skip is not a pass. Managed Neon is still pending.
 
-**Repository hygiene (2026-10-25):** `docs/archive/` and unused website media were removed, and history was rewritten to purge the archived n8n workflow export and large historical media. The n8n API key that was in that export must still be rotated; purging history does not revoke it.
+**Repository hygiene (2026-10-25):** `docs/archive/` and unused website media were removed, and history was rewritten to purge the archived n8n workflow export and large historical media. On December 26, 2026, the owner confirmed replacement of the n8n API key from that export.
 
 ## Earlier candidate notes (2026-10-15)
 ### That engineering candidate
